@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Request",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 100 }
+    },
+    {
+      "id": "task_coordinator_manager",
+      "type": "Agent",
+      "label": "Task Coordinator Manager",
+      "nodeCategory": "agent",
+      "agentId": "69654baa53963ad1e115114b",
+      "position": { "x": 100, "y": 250 }
+    },
+    {
+      "id": "research_assistant",
+      "type": "Agent",
+      "label": "Research Assistant",
+      "nodeCategory": "agent",
+      "agentId": "69654b81ee6d749fb303d17d",
+      "position": { "x": 50, "y": 400 }
+    },
+    {
+      "id": "content_generator",
+      "type": "Agent",
+      "label": "Content Generator",
+      "nodeCategory": "agent",
+      "agentId": "69654b94ee6d749fb303d183",
+      "position": { "x": 300, "y": 400 }
+    },
+    {
+      "id": "final_output",
+      "type": "Output",
+      "label": "Final Response",
+      "nodeCategory": "end",
+      "position": { "x": 100, "y": 550 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "task_coordinator_manager",
+      "id": "edge-1"
+    },
+    {
+      "source": "task_coordinator_manager",
+      "target": "research_assistant",
+      "id": "edge-2"
+    },
+    {
+      "source": "task_coordinator_manager",
+      "target": "content_generator",
+      "id": "edge-3"
+    },
+    {
+      "source": "research_assistant",
+      "target": "final_output",
+      "id": "edge-4"
+    },
+    {
+      "source": "content_generator",
+      "target": "final_output",
+      "id": "edge-5"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "agent_name": "Content Generator",
+  "agent_id": "69654b94ee6d749fb303d183",
+  "agent_purpose": "assistant",
+  "description": "Content generation agent that creates blog posts and other content based on research",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "content": "string",
+      "content_type": "string",
+      "word_count": "number",
+      "key_points": [
+        "string"
+      ],
+      "suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "content": "In recent years, the rise of digital technology has significantly transformed various industries, leading to increased efficiency and innovation. One key area of impact has been the integration of artificial intelligence and machine learning in business processes. Companies are leveraging these technologies to enhance customer experiences, streamline operations, and drive data-driven decision making. Moreover, the remote work trend, accelerated by the global pandemic, has highlighted the importance of robust digital infrastructures and cybersecurity measures. Businesses are adapting by investing in cloud services and virtual collaboration tools to maintain productivity and connectivity irrespective of geographical boundaries.",
+      "content_type": "article",
+      "word_count": 500,
+      "key_points": [
+        "Digital technology is transforming industries through increased efficiency.",
+        "AI and machine learning are central to modern business innovation.",
+        "Remote work has emphasized the need for strong digital infrastructures."
+      ],
+      "suggestions": [
+        "Explore more examples of AI applications in different sectors.",
+        "Discuss the potential challenges associated with digital transformation."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Content Generator",
+      "timestamp": "2023-11-03T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T19:32:40.330500",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "content": "In recent years, the rise of digital technology has significantly transformed various industries, leading to increased efficiency and innovation. One key area of impact has been the integration of artificial intelligence and machine learning in business processes. Companies are leveraging these technologies to enhance customer experiences, streamline operations, and drive data-driven decision making. Moreover, the remote work trend, accelerated by the global pandemic, has highlighted the importance of robust digital infrastructures and cybersecurity measures. Businesses are adapting by investing in cloud services and virtual collaboration tools to maintain productivity and connectivity irrespective of geographical boundaries.",
+      "content_type": "article",
+      "word_count": 500,
+      "key_points": [
+        "Digital technology is transforming industries through increased efficiency.",
+        "AI and machine learning are central to modern business innovation.",
+        "Remote work has emphasized the need for strong digital infrastructures."
+      ],
+      "suggestions": [
+        "Explore more examples of AI applications in different sectors.",
+        "Discuss the potential challenges associated with digital transformation."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Content Generator",
+      "timestamp": "2023-11-03T12:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "agent_name": "Research Assistant",
+  "agent_id": "69654b81ee6d749fb303d17d",
+  "agent_purpose": "assistant",
+  "description": "Research assistant agent that provides insights, sources, and key findings on topics",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "string"
+      ],
+      "key_insights": [
+        "string"
+      ],
+      "confidence": "number",
+      "related_topics": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "This is a sample response demonstrating the structure and content expected in your JSON reply. The response includes a comprehensive analysis and insights based on a hypothetical query, utilizing relevant sources and confidences.",
+      "sources": [
+        "example_source1",
+        "example_source2"
+      ],
+      "key_insights": [
+        "The format requires all fields to be included even if data is hypothetical.",
+        "Confidence levels are represented as a decimal between 0 and 1.",
+        "Sources should be relevant to the topic and listed as strings."
+      ],
+      "confidence": 0.95,
+      "related_topics": [
+        "data structure",
+        "research methodology"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Research Assistant",
+      "timestamp": "2023-11-11T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T19:32:34.297960",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "This is a sample response demonstrating the structure and content expected in your JSON reply. The response includes a comprehensive analysis and insights based on a hypothetical query, utilizing relevant sources and confidences.",
+      "sources": [
+        "example_source1",
+        "example_source2"
+      ],
+      "key_insights": [
+        "The format requires all fields to be included even if data is hypothetical.",
+        "Confidence levels are represented as a decimal between 0 and 1.",
+        "Sources should be relevant to the topic and listed as strings."
+      ],
+      "confidence": 0.95,
+      "related_topics": [
+        "data structure",
+        "research methodology"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Research Assistant",
+      "timestamp": "2023-11-11T12:00:00Z"
+    }
+  }
+}
